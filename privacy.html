@@ -44,7 +44,7 @@
 
     <h3>你的数据存在哪里</h3>
     <p><strong>这台 Mac。</strong>任务、日记、回顾和附件保存在你的用户文件夹里，Asaki 自己的应用数据文件夹中（资源库/Application Support/com.asaki.mac）。模型服务的密钥保存在这台 Mac 的钥匙串里，不会同步。</p>
-    <p><strong>你的 iCloud（可选）。</strong>打开 iCloud 同步后，同样的内容也会保存在你自己 iCloud 账户的私有数据库里，用于在你的设备之间同步。这部分数据由 Apple 按照 iCloud 的条款保管，只有你的 Apple 账户能访问，开发者看不到。单个超过 10MB 的附件只留在本机，不会同步。iCloud 同步默认关闭，可以随时在设置里关掉。</p>
+    <p><strong>你的 iCloud（可选）。</strong>打开 iCloud 同步后，同样的内容也会保存在你自己 iCloud 账户的私有数据库里，用于在你的设备之间同步。这部分数据由 Apple 按照 iCloud 的条款保管，只有你的 Apple 账户能访问，开发者看不到。很大的图片收下时会缩小，以便同步。iCloud 同步默认关闭，可以随时在设置里关掉。</p>
 
     <h3>什么时候会有内容离开这台 Mac</h3>
     <p>只有下面三种情况：</p>
@@ -68,7 +68,7 @@
     <ul>
       <li><strong>收录选中内容</strong>：按下快捷键（默认 ⌘⇧K）时，Asaki 通过你授予的辅助功能权限，读取最前面的 App 里你选中的文字；在浏览器里还会读取当前网页的标题和地址，作为来源。读不到时，它会替你按一次 ⌘C 再从剪贴板取，取完把剪贴板恢复原样。密码管理器和密码输入框里的内容一律不读。</li>
       <li><strong>没有选中内容时</strong>：Asaki 会收录你刚复制的内容，或你几分钟内刚截的屏（从系统保存截屏的文件夹里找，默认是桌面）。</li>
-      <li><strong>系统服务</strong>：在右键菜单的“服务”里选“收录到 Asaki”时，读取你选中的文字或文件。</li>
+      <li><strong>系统服务</strong>：在右键菜单的“服务”里选“收录到 Asaki”时，读取你选中的文字或图片。</li>
     </ul>
     <p>为了判断剪贴板里的内容是不是刚复制的，Asaki 在运行时会留意剪贴板是否发生变化，但不会读取其中的内容。图片里的文字由这台 Mac 本地识别，不会上传。读取到的内容只保存在你的 Asaki 里。辅助功能权限可以随时在系统设置的“隐私与安全性”里收回。</p>
 
@@ -104,7 +104,7 @@
 
     <h3>Where your things are kept</h3>
     <p><strong>On this Mac.</strong> Tasks, journal entries, reviews and attachments are kept in Asaki's own folder in your user folder (Library/Application Support/com.asaki.mac). Keys for model services are kept in this Mac's keychain and are never synced.</p>
-    <p><strong>In your iCloud, if you choose.</strong> With iCloud sync on, the same things are also kept in the private database of your own iCloud account, to sync between your devices. Apple keeps them under iCloud's terms; only your Apple Account can reach them, and the developer cannot see them. Attachments larger than 10 MB stay on the Mac they were added on. iCloud sync is off until you turn it on, and you can turn it off at any time in Settings.</p>
+    <p><strong>In your iCloud, if you choose.</strong> With iCloud sync on, the same things are also kept in the private database of your own iCloud account, to sync between your devices. Apple keeps them under iCloud's terms; only your Apple Account can reach them, and the developer cannot see them. Very large images are scaled down when kept, so that they sync. iCloud sync is off until you turn it on, and you can turn it off at any time in Settings.</p>
 
     <h3>When anything leaves this Mac</h3>
     <p>Only in these three cases:</p>
@@ -128,7 +128,7 @@
     <ul>
       <li><strong>Save Selection</strong>: when you press the shortcut (⌘⇧K by default), Asaki uses the Accessibility permission you granted to read the text you selected in the frontmost app; in a browser it also reads the page's title and address, as the source. When it cannot read the selection, it presses ⌘C for you, takes it from the clipboard, and then puts the clipboard back as it was. It never reads password managers or password fields.</li>
       <li><strong>When nothing is selected</strong>: Asaki keeps what you just copied, or a screenshot you took in the last few minutes, looked for in the folder macOS saves screenshots to (the Desktop unless you changed it).</li>
-      <li><strong>The system service</strong>: choosing “收录到 Asaki” (Save to Asaki) under Services in a context menu reads the text or files you selected.</li>
+      <li><strong>The system service</strong>: choosing “收录到 Asaki” (Save to Asaki) under Services in a context menu reads the text or images you selected.</li>
     </ul>
     <p>To tell whether the clipboard holds something you just copied, Asaki notices while it is running when the clipboard changes, without reading what is in it. Text in images is recognized on this Mac and never uploaded. What Asaki reads is kept only in your Asaki. You can take back the Accessibility permission at any time in System Settings, under Privacy &amp; Security.</p>
 
