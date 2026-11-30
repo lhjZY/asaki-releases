@@ -3,6 +3,15 @@
   <channel>
     <title>Asaki</title>
     <item>
+      <title>Asaki 0.1.14</title>
+      <pubDate>Mon, 30 Nov 2026 02:06:03 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>同步图标只在需要你处理时变红；离线时显示“联网后同步”。</li><li>无法同步的更改可以在设置里重试，或仅保留在本机。</li><li>只收录文字和图片，很大的图片收下时会缩小。</li></ul>]]></description>
+      <enclosure url="https://github.com/lhjZY/asaki-releases/releases/download/v0.1.14/Asaki-arm64.dmg" type="application/octet-stream" length="9957110" sparkle:edSignature="Qb/A7RSt+DPui8L3l4CZ4Rr1MRl/cPSAylx0L+hiB6ELoWp0BUVYXRu23RwUARIdt6VLI+DqGI5ETwoN126JBQ=="/>
+    </item>
+    <item>
       <title>Asaki 0.1.13</title>
       <pubDate>Wed, 25 Nov 2026 10:35:30 +0000</pubDate>
       <sparkle:version>14</sparkle:version>
