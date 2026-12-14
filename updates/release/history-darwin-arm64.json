@@ -1,0 +1,13 @@
+{
+  "target": "darwin-arm64",
+  "channel": "release",
+  "history": [
+    {
+      "version": "0.2.2",
+      "url": "https://github.com/lhjZY/asaki-releases/releases/download/v0.2.2/asaki-0.2.2-darwin-arm64.tar.zst",
+      "size": 18475607,
+      "sha256": "2fb32f8e8e44035a9bad3eca41b6e483bb8097cad7f6f1a3568e756c95e95964",
+      "signature": "9LU+u1JK+G1/lYw+h/bdx3YYq3h4zUaOhnOqsNqqH6B/AjHSJrl9KLQ1zGW28wzKFQrMG6bt4lD11H7WgklGCg=="
+    }
+  ]
+}
