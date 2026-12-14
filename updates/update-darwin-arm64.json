@@ -1,8 +1,24 @@
 {
-  "version": "0.2.0",
-  "notes": "- Asaki 用 MyGo 重写，Mac 和 Windows 共用一套代码。",
-  "date": "2026-12-14T08:05:07Z",
-  "url": "https://github.com/lhjZY/asaki-releases/releases/download/v0.2.0/asaki-0.2.0-darwin-arm64.tar.gz",
-  "size": 19864327,
-  "signature": "rus2/lJI1K3Rqxiuv/Fr8r0Nb3LX1C3lPuoIkfcnzOBqiqzGBIBjO40z9jd+wbH9y2tHq5aT04kK3juwRAocAw=="
+  "version": "0.2.1",
+  "notes": "- 收录的内容现在放在笔记文件夹的「收录」里，在笔记侧栏单独显示。原来「日记」里的内容会自动搬过去，搬之前在笔记文件夹里留一份备份。\n- 新的笔记文件夹第一次打开时带一组教程笔记。\n- 可以把磁盘上的文件夹导入笔记：菜单「笔记」›「导入文件夹…」，或把文件夹拖进侧栏。",
+  "date": "2026-12-14T09:37:06Z",
+  "url": "https://github.com/lhjZY/asaki-releases/releases/download/v0.2.1/asaki-0.2.1-darwin-arm64.tar.gz",
+  "size": 19969062,
+  "signature": "95XbC2zCJA4CnibSG2lauHZh5BnQPmrYLEbx0qNQiu7SdRW29A0E1FDoHyaW/ZZrASz2AimJ53ttsZLHt+lQDw==",
+  "deltas": [
+    {
+      "from": "0.2.0",
+      "url": "https://github.com/lhjZY/asaki-releases/releases/download/v0.2.1/asaki-0.2.0-to-0.2.1-darwin-arm64.delta",
+      "size": 1697313,
+      "signature": "6JeBa/y3gOJ4sRxFXLku9UCWCvB9/Od35glw6thfHnOZCUmBwwZbt8mecuyJTIMzKZpPag4MtqVrNZzQSLbhCg=="
+    }
+  ],
+  "previous": [
+    {
+      "version": "0.2.0",
+      "url": "https://github.com/lhjZY/asaki-releases/releases/download/v0.2.0/asaki-0.2.0-darwin-arm64.tar.gz",
+      "size": 19864327,
+      "signature": "rus2/lJI1K3Rqxiuv/Fr8r0Nb3LX1C3lPuoIkfcnzOBqiqzGBIBjO40z9jd+wbH9y2tHq5aT04kK3juwRAocAw=="
+    }
+  ]
 }
