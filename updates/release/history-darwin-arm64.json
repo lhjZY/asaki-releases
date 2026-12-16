@@ -3,6 +3,13 @@
   "channel": "release",
   "history": [
     {
+      "version": "0.2.4",
+      "url": "https://github.com/lhjZY/asaki-releases/releases/download/v0.2.4/asaki-0.2.4-darwin-arm64.tar.zst",
+      "size": 18470731,
+      "sha256": "39f7aa1a5a27994c3dfca30da0b313351b7414d2addb37ae6626c14ad26e6bf7",
+      "signature": "xeQQXv1nUzbLYbRRrYWm6JUBBe61cWKTukL8B4/IUbUXd+kz9k+qEac9iAnOsTgfasX6Et28ir42qoVzZuFaBw=="
+    },
+    {
       "version": "0.2.3",
       "url": "https://github.com/lhjZY/asaki-releases/releases/download/v0.2.3/asaki-0.2.3-darwin-arm64.tar.zst",
       "size": 18475137,
