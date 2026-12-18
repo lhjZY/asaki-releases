@@ -3,6 +3,13 @@
   "channel": "release",
   "history": [
     {
+      "version": "0.2.6",
+      "url": "https://github.com/lhjZY/asaki-releases/releases/download/v0.2.6/asaki-0.2.6-darwin-arm64.tar.zst",
+      "size": 18481277,
+      "sha256": "e7830acf1b6a58e2e031875f43c5b32b2cc9a21d826a2aee790fd4326d67e5dd",
+      "signature": "PYQ6UzFh/4PtHxYHFMiewvZpOXo2rakeXbFQ90h9B2MVwa7dgE905Sy293e9d8bmwSqnEAKuSMqXcCICZNBLAQ=="
+    },
+    {
       "version": "0.2.5",
       "url": "https://github.com/lhjZY/asaki-releases/releases/download/v0.2.5/asaki-0.2.5-darwin-arm64.tar.zst",
       "size": 18478309,
@@ -15,13 +22,6 @@
       "size": 18470731,
       "sha256": "39f7aa1a5a27994c3dfca30da0b313351b7414d2addb37ae6626c14ad26e6bf7",
       "signature": "xeQQXv1nUzbLYbRRrYWm6JUBBe61cWKTukL8B4/IUbUXd+kz9k+qEac9iAnOsTgfasX6Et28ir42qoVzZuFaBw=="
-    },
-    {
-      "version": "0.2.3",
-      "url": "https://github.com/lhjZY/asaki-releases/releases/download/v0.2.3/asaki-0.2.3-darwin-arm64.tar.zst",
-      "size": 18475137,
-      "sha256": "d0128a61fbdd1cd348b383b2b65dc7818938df5c79e4564384b22c53b207a86f",
-      "signature": "vyLukbDek67xXE1MLQe477W5SR/AR9ZklHCpmhs8tnkIDsL89LFjnGHdFTd5TFK/1t8mzSqO6RpeB7PEv0fCBA=="
     }
   ]
 }
