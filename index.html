@@ -3,7 +3,7 @@
   The website of Asaki, the full edition (GitHub Pages; Asaki Lite's site is in the app repository),
   in the "Paper" direction: warm white, hairlines, the drawing as it is.
   Both languages are in the page; html[data-lang] decides which is shown (see site.js).
-  The screenshots come from a trial database (ASAKI_DATA_FILE), never from real data.
+  The screenshots are rendered from made-up data, never from real data. The app is in Chinese only.
 -->
 <html lang="zh-CN" data-lang="zh">
 <head>
@@ -40,7 +40,7 @@
         <span lang="en">Asaki is a Mac app that divides the year into 36 periods of ten days. Plan what to do, capture what you think and read, and look back at the end of every period.</span>
       </p>
       <a class="button" href="#download"><span lang="zh">下载 Mac 版</span><span lang="en">Download for macOS</span></a>
-      <p class="note"><span lang="zh">版本 0.3.0，需要 macOS 26</span><span lang="en">Version 0.3.0. Requires macOS 26.</span></p>
+      <p class="note"><span lang="zh">版本 0.3.0，需要 macOS 26</span><span lang="en">Version 0.3.0. Requires macOS 26. The app is in Chinese.</span></p>
     </div>
     <img class="portrait" src="assets/asaki.png" width="1024" height="1024"
       alt="Asaki：戴圆框眼镜、扎低马尾的女孩，黑色线稿">
@@ -56,9 +56,9 @@
   </div>
 
   <div class="wrap">
-    <img class="shot" lang="zh" src="assets/app-zh.png" width="2392" height="1612"
+    <img class="shot" lang="zh" src="assets/app.png" width="2392" height="1612"
       alt="Asaki 的待办：以后、第 32 个十天、今天三列">
-    <img class="shot" lang="en" src="assets/app-en.png" width="2392" height="1612"
+    <img class="shot" lang="en" src="assets/app.png" width="2392" height="1612"
       alt="Asaki's to-dos in three columns: Later, Period 32 and Today">
   </div>
 
@@ -132,16 +132,14 @@
       <div>
         <h2><span lang="zh">在任何 App 里，一个快捷键</span><span lang="en">One shortcut, from any app</span></h2>
         <p>
-          <span lang="zh">收录面板浮在当前 App 之上，记下一件待办、一个念头或一段读到的文字，不必离开手上的事。灵感、读书摘录这样的场景可以改名，也可以自己添加。选中的文字和图片，或者刚复制的内容，也能直接收进今天。</span>
-          <span lang="en">The capture panel floats over the app you are in. Write down a task, a thought or a passage you have read without leaving what you are doing. Scenes such as Ideas and Reading Notes can be renamed, and you can add your own. Selected text and images, or whatever you have just copied, go straight into today.</span>
+          <span lang="zh">收录面板浮在当前 App 之上，记下一件待办，或者随手写几句，不必离开手上的事。选中的文字、刚复制的内容和刚截的图，也能直接收进今天，并记下来源。</span>
+          <span lang="en">The capture panel floats over the app you are in. Write down a task or jot a few lines without leaving what you are doing. Selected text, whatever you have just copied and the screenshot you have just taken go straight into today, with their source.</span>
         </p>
       </div>
       <figure>
         <dl class="keys">
           <div><dt><kbd>⌥</kbd><kbd>Space</kbd></dt><dd><span lang="zh">待办</span><span lang="en">To-do</span></dd></div>
           <div><dt><kbd>⇧</kbd><kbd>⌘</kbd><kbd>J</kbd></dt><dd><span lang="zh">随手记</span><span lang="en">Jot</span></dd></div>
-          <div><dt><kbd>⌃</kbd><kbd>⌥</kbd><kbd>1</kbd></dt><dd><span lang="zh">灵感</span><span lang="en">Ideas</span></dd></div>
-          <div><dt><kbd>⌃</kbd><kbd>⌥</kbd><kbd>2</kbd></dt><dd><span lang="zh">读书摘录</span><span lang="en">Reading Notes</span></dd></div>
           <div><dt><kbd>⇧</kbd><kbd>⌘</kbd><kbd>K</kbd></dt><dd><span lang="zh">收录选中内容</span><span lang="en">Save Selection</span></dd></div>
         </dl>
       </figure>
@@ -149,16 +147,16 @@
 
     <div class="feature wide">
       <div>
-        <h2><span lang="zh">今天，排成一条线</span><span lang="en">Today, in one line</span></h2>
+        <h2><span lang="zh">收下的，按时间排好</span><span lang="en">What you captured, in order</span></h2>
         <p>
-          <span lang="zh">今天收下的内容按时间排列，旁边是今日回顾。记录点进去就能改，支持 Markdown，边写边显示效果；图片跟在记录下方。</span>
-          <span lang="en">What you captured today is laid out by time, with today's review beside it. Click an entry to change it. Markdown is shown as you type, and images sit under their entry.</span>
+          <span lang="zh">收录页按十天和日期整理，今天总在最前。每一条都标着时间，点进去就能改；支持 Markdown，边写边显示效果，图片直接显示在内容里。</span>
+          <span lang="en">Captures are kept by period and day, with today always first. Every entry carries its time, and a click is all it takes to change it. Markdown is shown as you type, and images appear in place.</span>
         </p>
       </div>
-      <img class="shot" lang="zh" src="assets/today-zh.png" width="2392" height="1292" loading="lazy"
-        alt="Asaki 的今日：按时间排列的记录和今日回顾">
-      <img class="shot" lang="en" src="assets/today-en.png" width="2392" height="1292" loading="lazy"
-        alt="Asaki's Today page: entries by time, with today's review">
+      <img class="shot" lang="zh" src="assets/captures.png" width="2392" height="1372" loading="lazy"
+        alt="Asaki 的收录：左侧是十天和日期，右侧是今天按时间排列的内容">
+      <img class="shot" lang="en" src="assets/captures.png" width="2392" height="1372" loading="lazy"
+        alt="Asaki's captures: periods and days on the left, today's entries by time on the right">
     </div>
   </section>
 
@@ -168,22 +166,22 @@
       <div>
         <h2><span lang="zh">每个十天，回头看一次</span><span lang="en">Look back every ten days</span></h2>
         <p>
-          <span lang="zh">过去的日子按年、十天、天整理在记录里。选中一个十天，能看到各部分的完成情况、做完和没做完的待办，以及每一天的回顾与记录。一个十天结束还没回顾时，记录的图标上会出现一个蓝点。</span>
-          <span lang="en">Past days are kept in Records by year, period and day. Choose a period to see how each part of life went, the tasks done and not done, and every day's review and entries. When a period has ended without a review, a blue dot appears on the Records icon.</span>
+          <span lang="zh">选中一个十天，能看到各部分的完成情况、做完和没做完的待办，以及每一天的回顾与收录。一个十天结束还没回顾时，「收录」按钮上会出现一个蓝点。</span>
+          <span lang="en">Choose a period to see how each part of life went, the tasks done and not done, and every day's review and captures. When a period has ended without a review, a blue dot appears on the captures button.</span>
         </p>
       </div>
-      <img class="shot" lang="zh" src="assets/records-zh.png" width="2392" height="1612" loading="lazy"
-        alt="Asaki 的记录：左侧按十天和天整理，右侧是第 32 个十天的回顾">
-      <img class="shot" lang="en" src="assets/records-en.png" width="2392" height="1612" loading="lazy"
-        alt="Asaki's Records: periods and days on the left, the review of period 32 on the right">
+      <img class="shot" lang="zh" src="assets/review.png" width="2392" height="1612" loading="lazy"
+        alt="Asaki 的回顾：第 32 个十天里各部分的完成情况、做完的待办和写好的回顾">
+      <img class="shot" lang="en" src="assets/review.png" width="2392" height="1612" loading="lazy"
+        alt="Asaki's review of period 32: how each part of life went, the tasks done, and the written review">
     </div>
 
     <div class="feature">
       <div>
         <h2><span lang="zh">请模型写一段回顾</span><span lang="en">Have a model write the review</span></h2>
         <p>
-          <span lang="zh">回顾里的统计和列表都直接来自你的记录，不需要 AI。想要一段文字时，可以选一个模型服务来写，用你自己的密钥。只有点“生成回顾”时才会发送，发送前可以查看全文，结果确认后才保存。</span>
-          <span lang="en">The figures and lists in a review come straight from your records, with no AI involved. When you want it written up, choose a model service and use your own key. Nothing is sent until you click Generate, you can read everything before it goes, and the result is saved only when you accept it.</span>
+          <span lang="zh">回顾里的统计和列表都直接来自你的待办，不需要 AI。想要一段文字时，可以选一个模型服务来写，用你自己的密钥。只有点“生成回顾”时才会发送，发送前可以查看全文，结果确认后才保存。</span>
+          <span lang="en">The figures and lists in a review come straight from your tasks, with no AI involved. When you want it written up, choose a model service and use your own key. Nothing is sent until you ask for a review, you can read everything before it goes, and the result is saved only when you accept it.</span>
         </p>
       </div>
       <figure>
@@ -206,27 +204,23 @@
       </div>
       <div>
         <dt><span lang="zh">搜索</span><span lang="en">Search</span></dt>
-        <dd><span lang="zh">在任何视图按 ⌘F。日记、回顾和待办里的文字都能搜到，结果按十天分组，搜到的字会标出来。</span><span lang="en">Press ⌘F anywhere. Journal entries, reviews and tasks are all searched, with results grouped by period and every match highlighted.</span></dd>
+        <dd><span lang="zh">按 ⌘F，收录、回顾和待办里的文字都能搜到，结果按十天分组，搜到的字会标出来。</span><span lang="en">Press ⌘F to search captures, reviews and tasks, with results grouped by period and every match highlighted.</span></dd>
       </div>
       <div>
-        <dt><span lang="zh">附件</span><span lang="en">Attachments</span></dt>
-        <dd><span lang="zh">图片可以粘贴、拖入或收录，和记录放在一起；很大的图片会缩小。</span><span lang="en">Paste, drop or capture images, and they are kept with their entry. Very large ones are scaled down.</span></dd>
-      </div>
-      <div>
-        <dt><span lang="zh">导出与导入</span><span lang="en">Export and import</span></dt>
-        <dd><span lang="zh">导出一个十天或全部记录，每天一个 Markdown 文件，附件放在旁边，任何编辑器都能打开。Markdown 文件也能导入成日记。</span><span lang="en">Export a period or everything as one Markdown file a day, attachments alongside, readable in any editor. Markdown files can be imported into the journal too.</span></dd>
+        <dt><span lang="zh">图片</span><span lang="en">Images</span></dt>
+        <dd><span lang="zh">图片可以粘贴、拖入或收录，和文字放在一起，也能复制、存储和预览。</span><span lang="en">Paste, drop or capture images, and they are kept with your words, to copy, save or preview later.</span></dd>
       </div>
       <div>
         <dt><span lang="zh">iCloud 同步</span><span lang="en">iCloud sync</span></dt>
-        <dd><span lang="zh">任务、日记和附件通过你自己的 iCloud 在设备之间同步，开发者看不到。默认关闭。</span><span lang="en">Tasks, journal and attachments sync through your own iCloud, where the developer cannot see them. Off until you turn it on.</span></dd>
+        <dd><span lang="zh">任务、收录、回顾和图片通过你自己的 iCloud 在 Mac 之间同步，开发者看不到。默认关闭。</span><span lang="en">Tasks, captures, reviews and images sync between your Macs through your own iCloud, where the developer cannot see them. Off until you turn it on.</span></dd>
       </div>
       <div>
         <dt><span lang="zh">数据在你的 Mac 上</span><span lang="en">Your data, on your Mac</span></dt>
         <dd><span lang="zh">没有账户和服务器，不收集使用数据。模型服务的密钥只存在这台 Mac 的钥匙串里。</span><span lang="en">No account, no server, no usage data. Keys for model services stay in this Mac's keychain.</span></dd>
       </div>
       <div>
-        <dt><span lang="zh">中文与 English</span><span lang="en">Chinese and English</span></dt>
-        <dd><span lang="zh">界面可以在中文和英文之间切换，浅色、深色主题跟随系统或自选。</span><span lang="en">Switch the app between Chinese and English, and follow the system's light or dark appearance or pick one.</span></dd>
+        <dt><span lang="zh">外观</span><span lang="en">Appearance</span></dt>
+        <dd><span lang="zh">窗口使用液态玻璃，可以关闭。浅色、深色跟随系统或自选，各有多套主题。</span><span lang="en">The window is Liquid Glass, which you can turn off. Follow the system’s light or dark appearance or pick one, each with several themes.</span></dd>
       </div>
     </dl>
   </section>
@@ -235,7 +229,7 @@
     <img src="assets/icon.png" alt="" width="72" height="72">
     <h2><span lang="zh">从这个十天开始</span><span lang="en">Start with this period</span></h2>
     <a class="button" href="https://github.com/lhjZY/asaki-releases/releases/latest/download/Asaki-arm64.dmg" data-download><span lang="zh">下载 Mac 版</span><span lang="en">Download for macOS</span></a>
-    <p class="note"><span lang="zh">版本 0.3.0，需要 macOS 26</span><span lang="en">Version 0.3.0. Requires macOS 26.</span></p>
+    <p class="note"><span lang="zh">版本 0.3.0，需要 macOS 26</span><span lang="en">Version 0.3.0. Requires macOS 26. The app is in Chinese.</span></p>
   </section>
 </main>
 
